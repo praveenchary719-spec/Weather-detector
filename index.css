@@ -4,11 +4,10 @@ html, body{
     font-family: Arial, Helvetica, sans-serif;
     font-size: 12pt;
     background: black;
-    color: #ffffff;
+    color: white;
 }
 :focus{
     outline: none;
-
 }
 header{
     height: 70px;
@@ -20,7 +19,7 @@ header img{
     margin: 0 10px;
 }
 header label{
-    font-size: 16pt;
+    font-size: 20pt;
     font-weight: 600;
 }
 footer{
@@ -32,8 +31,12 @@ footer{
 section{
     height: calc(100% - 100px);
     overflow: auto;
-    background: reg(255, 255, 255, 0.1);
-
+    background: rgb(255, 255, 255, 0.1);
+}
+section .container{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
 }
 section .container .input-group{
     display: flex;
@@ -41,7 +44,7 @@ section .container .input-group{
 }
 section .container .input-group input{
     height: 35px;
-    width: 350px;
+    width: 300px;
     border: 1px solid silver;
     border-radius: 5px;
 }
@@ -50,15 +53,16 @@ section .container .input-group button{
     border: none;
     border-radius: 5px;
     background: dodgerblue;
-    color: #ffffff;
+    color: white;
     cursor: pointer;
     margin: 0 10px;
     padding: 0 10px;
-
 }
 section .container .weatherDetails{
     display: flex;
     gap: 20px;
+    color: yellow;
+    align-items: center;
 }
 section .container .errorMsg{
     color: red;
